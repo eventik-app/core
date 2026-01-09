@@ -1,0 +1,23 @@
+{
+  "name": "@eventic/core",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "description": "Core utilities and shared setup",
+  "author": {
+    "name": "Andrew",
+    "url": "https://github.com/andreytr449"
+  },
+  "license": "ISC",
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "prettier": "^3.0.0"
+  },
+  "dependencies": {
+    "@trivago/prettier-plugin-sort-imports": "^5.2.2"
+  },
+  "exports": {
+    "prettier": "./src/prettier.config.mjs"
+  }
+}
