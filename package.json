@@ -1,6 +1,6 @@
 {
   "name": "@eventik/core",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "commonjs",
   "description": "Core utilities and shared setup",
   "author": {
