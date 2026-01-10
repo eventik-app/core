@@ -1,0 +1,12 @@
+.github/
+*.log
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+node_modules/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+dist/
+build/
